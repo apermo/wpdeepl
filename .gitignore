@@ -1,0 +1,30 @@
+# WordPress
+.htaccess
+wp-config.php
+
+# Plugin specific
+*.log
+current-context.md
+post-mortem.md
+*.zip
+*.tar.gz
+
+# Development
+node_modules/
+.sass-cache/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Credentials
+credentials.json
+.env
+config.local.php
